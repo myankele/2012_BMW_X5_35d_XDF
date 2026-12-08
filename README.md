@@ -34,7 +34,7 @@
 - AI says : "Show me Table ABC"
 - Open TunnerPro, Select XDF, Open Bin
 - Double click Table ABC in the Parameter Tree (may need to use find)
-- Click any cell in the table and press Shift-Ctrl-C, that selects axis and data
+- Click any cell in the table and press Shift-Ctrl-A, that selects axis and data.
 - Copy and paste into AI
 - AI will update the table and you can paste it back into TunerPro
 - Save Bin, Write
