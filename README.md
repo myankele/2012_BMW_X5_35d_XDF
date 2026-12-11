@@ -1,6 +1,9 @@
 # Repository : 2012_BMW_X5_35d_XDF
 # TunerPro XDF for 2012 BMW X5 35d
 
+# Superseded by https://github.com/th3cavalry/EDC17CP09-Master-XDF-Library/tree/main/SW1037550612_E70-E90_M57TU2 #
+# Please join https://discord.gg/9TvvHxgEm  M57 XDF Discord for interactive support #
+
 ## Please Update!
 - Update the repo with any new findings
 - Update this file or add another instructions file
